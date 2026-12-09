@@ -68,7 +68,7 @@ Four login nodes behind a DNS round robin handle interactive sessions and job su
 
 From there the facility offers several ways to work, and most people use more than one. A shell, for developing and compiling against software delivered over CVMFS. Notebooks, through JupyterLab and BinderHub, with Dask to scale a session out across the batch pool. Coffea-casa, a preconfigured columnar analysis environment. REANA, for workflows that have to be reproducible later. And increasingly an agentic route, where an LLM client reaches facility services through a credential-brokered gateway that mints short-lived, per-service tokens rather than handing an agent a user's credentials.
 
-Over the past year the facility served about 458 batch users and 757 interactive users, with roughly 90 people on it in a typical day.
+Over the past year the facility served about 458 batch users and 757 interactive users, with roughly 90 people on it in a typical day. As of October 2026 more than 350 users were active, from more than 80 institutions.
 
 ## Compute
 
@@ -135,6 +135,6 @@ The open question those results raise is not whether the hardware can do it. It 
 
 ## The other U.S. ATLAS analysis facilities
 
-UChicago is one of three analysis facilities serving U.S. ATLAS, alongside **Brookhaven National Laboratory**, whose facility is built on the lab's Scientific Computing and Data Facility and shared with DUNE, Belle II and FCC, and **SLAC**, whose facility runs on the Shared Science Data Facility with a Slurm batch system and a parallel filesystem.
+UChicago is one of three analysis facilities serving U.S. ATLAS, and by a wide margin the largest, at six to fifteen times the scale of the other two: **Brookhaven National Laboratory**, whose facility is built on the lab's Scientific Computing and Data Facility and shared with DUNE, Belle II and FCC, and **SLAC**, whose facility runs on the Shared Science Data Facility with a Slurm batch system and a parallel filesystem.
 
 The three have converged on a similar set of services: shell access, notebooks with scale-out, batch, and a common analysis software stack from CVMFS. They still differ in the details that matter when someone moves between them, including identity and account creation, storage quotas and capabilities, batch system and supported software environments. Reducing that friction, so an analysis written at one facility runs at another without rework, is an active concern across all three.
