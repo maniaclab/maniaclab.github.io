@@ -16,11 +16,15 @@ facts:
     label: At about 93% success, moving roughly 40 PB over the research network
   - value: Second only to CERN
     label: Among ATLAS computing centres worldwide, and the largest in the United States
+facts_note: Operations figures are for July–September 2026; cores and storage are as of October 2026.
 figure:
   src: /assets/img/mwt2-dc.jpg
   alt: "Row A in the POD-C data centre: two rack doors stand open on the left, showing columns of Dell servers with blue status lights, while a line of closed white racks recedes down the corridor under overhead cable trays and conduit."
   caption: Row A in POD-C, with the front doors of two racks open. The Analysis Facility and the UChicago third of MWT2 share this room.
 links:
+  - title: Overview (PDF, October 2026)
+    url: /assets/docs/maniaclab-mwt2-af-overview-2026-10.pdf
+    note: "The data facilities behind frontier science, a six-page overview of MWT2 and the Analysis Facility"
   - title: Worldwide LHC Computing Grid
     url: https://wlcg.web.cern.ch/
     note: The global grid MWT2 is part of
@@ -109,7 +113,7 @@ The facility also provides LOCALGROUPDISK, a Rucio storage endpoint where indivi
 
 ## What a quarter looks like
 
-In a recent quarter MWT2 completed about **9.2 million jobs** at roughly 93% success and moved
+In the July–September 2026 quarter MWT2 completed about **9.2 million jobs** at roughly 93% success and moved
 close to **40 petabytes** over the research network. It holds around 88 million files.
 
 The wide-area traffic is a two-way exchange with the rest of the grid rather than a one-way

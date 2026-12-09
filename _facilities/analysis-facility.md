@@ -16,6 +16,7 @@ facts:
     label: Ceph-backed user storage, about 1.7 PB usable at three-way replication
   - value: 757 users
     label: Unique interactive users over the past year, from more than 80 institutions
+facts_note: Cluster inventory is an October 2026 snapshot.
 figure:
   src: /assets/img/af-architecture.svg
   alt: "Diagram: physicists reach the Analysis Facility through ssh login nodes, dedicated Jupyter nodes or a credential-brokered MCP gateway. These feed facility services on Kubernetes, an HTCondor pool, JupyterLab and BinderHub, Coffea-casa, REANA, ServiceX, Triton inference and XCache, with 38 GPUs. Those services read and write layered storage: NFS home directories, CephFS user data, a solid-state pool, worker-local scratch, an erasure-coded cold tier and LOCALGROUPDISK at MWT2. Batch work overflows to the MWT2 pool by flocking."
@@ -24,6 +25,9 @@ links:
   - title: af.uchicago.edu
     url: https://af.uchicago.edu/
     note: The facility's front door, open to U.S. ATLAS members and their collaborators
+  - title: Overview (PDF, October 2026)
+    url: /assets/docs/maniaclab-mwt2-af-overview-2026-10.pdf
+    note: "The data facilities behind frontier science, a six-page overview of MWT2 and the Analysis Facility"
   - title: ATLAS at MANIAC Lab
     url: /collaborations/atlas/
     note: The experiment the facility serves
@@ -64,7 +68,7 @@ Four login nodes behind a DNS round robin handle interactive sessions and job su
 
 From there the facility offers several ways to work, and most people use more than one. A shell, for developing and compiling against software delivered over CVMFS. Notebooks, through JupyterLab and BinderHub, with Dask to scale a session out across the batch pool. Coffea-casa, a preconfigured columnar analysis environment. REANA, for workflows that have to be reproducible later. And increasingly an agentic route, where an LLM client reaches facility services through a credential-brokered gateway that mints short-lived, per-service tokens rather than handing an agent a user's credentials.
 
-Over the past year the facility served about 458 batch users and 757 interactive users, with roughly 90 people on it in a typical day.
+Over the past year the facility served about 458 batch users and 757 interactive users, with roughly 90 people on it in a typical day. As of October 2026 more than 350 users were active, from more than 80 institutions.
 
 ## Compute
 
@@ -97,7 +101,7 @@ Beneath the shell and the notebook sits the stack a data-intensive analysis actu
 and the quarterly numbers give a sense of the load it carries.
 
 **ServiceX** delivers columnar data on demand — about 24,000 extraction requests across 166
-datasets in a recent quarter, serving 6.9 billion records. **Triton** provides
+datasets in the July–September 2026 quarter, serving 6.9 billion records. **Triton** provides
 inference-as-a-service, sustaining roughly 5,500 to 7,000 inferences per second without
 failures under stress testing. **XCache** keeps about 2.3 PB served from close to the compute
 rather than fetched across the wide area. **coffea-casa** supplies scalable interactive Python,
@@ -112,7 +116,7 @@ That choice is the facility's defining difference from the Tier 2 center beside 
 
 ## The cluster as it runs
 
-A live snapshot gives a better picture of the facility than any architecture diagram: 141
+A snapshot from October 2026 gives a better picture of the facility than any architecture diagram: 141
 worker nodes carrying **859 deployments across 76 namespaces**, with roughly **3,234 pods**
 running at once.
 
@@ -131,6 +135,6 @@ The open question those results raise is not whether the hardware can do it. It 
 
 ## The other U.S. ATLAS analysis facilities
 
-UChicago is one of three analysis facilities serving U.S. ATLAS, alongside **Brookhaven National Laboratory**, whose facility is built on the lab's Scientific Computing and Data Facility and shared with DUNE, Belle II and FCC, and **SLAC**, whose facility runs on the Shared Science Data Facility with a Slurm batch system and a parallel filesystem.
+UChicago is one of three analysis facilities serving U.S. ATLAS, and by a wide margin the largest, at six to fifteen times the scale of the other two: **Brookhaven National Laboratory**, whose facility is built on the lab's Scientific Computing and Data Facility and shared with DUNE, Belle II and FCC, and **SLAC**, whose facility runs on the Shared Science Data Facility with a Slurm batch system and a parallel filesystem.
 
 The three have converged on a similar set of services: shell access, notebooks with scale-out, batch, and a common analysis software stack from CVMFS. They still differ in the details that matter when someone moves between them, including identity and account creation, storage quotas and capabilities, batch system and supported software environments. Reducing that friction, so an analysis written at one facility runs at another without rework, is an active concern across all three.
