@@ -24,6 +24,9 @@ links:
   - title: af.uchicago.edu
     url: https://af.uchicago.edu/
     note: The facility's front door, open to U.S. ATLAS members and their collaborators
+  - title: Overview (PDF, October 2026)
+    url: /assets/docs/maniaclab-mwt2-af-overview-2026-10.pdf
+    note: "The data facilities behind frontier science, a six-page overview of MWT2 and the Analysis Facility"
   - title: ATLAS at MANIAC Lab
     url: /collaborations/atlas/
     note: The experiment the facility serves

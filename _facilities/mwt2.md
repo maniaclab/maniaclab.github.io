@@ -21,6 +21,9 @@ figure:
   alt: "Row A in the POD-C data centre: two rack doors stand open on the left, showing columns of Dell servers with blue status lights, while a line of closed white racks recedes down the corridor under overhead cable trays and conduit."
   caption: Row A in POD-C, with the front doors of two racks open. The Analysis Facility and the UChicago third of MWT2 share this room.
 links:
+  - title: Overview (PDF, October 2026)
+    url: /assets/docs/maniaclab-mwt2-af-overview-2026-10.pdf
+    note: "The data facilities behind frontier science, a six-page overview of MWT2 and the Analysis Facility"
   - title: Worldwide LHC Computing Grid
     url: https://wlcg.web.cern.ch/
     note: The global grid MWT2 is part of
