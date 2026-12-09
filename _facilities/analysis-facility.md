@@ -16,6 +16,7 @@ facts:
     label: Ceph-backed user storage, about 1.7 PB usable at three-way replication
   - value: 757 users
     label: Unique interactive users over the past year, from more than 80 institutions
+facts_note: Cluster inventory is an October 2026 snapshot.
 figure:
   src: /assets/img/af-architecture.svg
   alt: "Diagram: physicists reach the Analysis Facility through ssh login nodes, dedicated Jupyter nodes or a credential-brokered MCP gateway. These feed facility services on Kubernetes, an HTCondor pool, JupyterLab and BinderHub, Coffea-casa, REANA, ServiceX, Triton inference and XCache, with 38 GPUs. Those services read and write layered storage: NFS home directories, CephFS user data, a solid-state pool, worker-local scratch, an erasure-coded cold tier and LOCALGROUPDISK at MWT2. Batch work overflows to the MWT2 pool by flocking."
@@ -100,7 +101,7 @@ Beneath the shell and the notebook sits the stack a data-intensive analysis actu
 and the quarterly numbers give a sense of the load it carries.
 
 **ServiceX** delivers columnar data on demand — about 24,000 extraction requests across 166
-datasets in a recent quarter, serving 6.9 billion records. **Triton** provides
+datasets in the July–September 2026 quarter, serving 6.9 billion records. **Triton** provides
 inference-as-a-service, sustaining roughly 5,500 to 7,000 inferences per second without
 failures under stress testing. **XCache** keeps about 2.3 PB served from close to the compute
 rather than fetched across the wide area. **coffea-casa** supplies scalable interactive Python,
@@ -115,7 +116,7 @@ That choice is the facility's defining difference from the Tier 2 center beside 
 
 ## The cluster as it runs
 
-A live snapshot gives a better picture of the facility than any architecture diagram: 141
+A snapshot from October 2026 gives a better picture of the facility than any architecture diagram: 141
 worker nodes carrying **859 deployments across 76 namespaces**, with roughly **3,234 pods**
 running at once.
 
