@@ -20,6 +20,9 @@ links:
   - title: PSD Connect
     url: https://psdconnect.uchicago.edu/
     note: Sign-in for any researcher in the UChicago Physical Sciences Division
+  - title: Pile JupyterHub
+    url: https://jupyterhub.pile.uchicago.edu/
+    note: Notebook sessions on the Pile cluster
   - title: IRIS-HEP
     url: https://iris-hep.org/
     note: The institute whose Scalable Systems Laboratory the Lab hosts
@@ -63,11 +66,25 @@ The point of River is that things are allowed to break there.
 
 ## Pile, the PSD cluster
 
+Pile is a Kubernetes cluster in the Hinds building that the Lab runs for the University's Physical Sciences Division. Researchers get in through **[PSD Connect](https://psdconnect.uchicago.edu/)** with their CNetID, and notebook sessions run at **[jupyterhub.pile.uchicago.edu](https://jupyterhub.pile.uchicago.edu/)**.
+
 Pile serves people, not grid workflows. It provides interactive login nodes, HTCondor batch, notebook sessions through BinderHub and JupyterHub, Ceph storage with a separate pool for scratch, CVMFS for software delivery, and a Globus endpoint for moving datasets in and out.
 
 Two communities use it. The University of Chicago group on [SBND](/collaborations/sbnd/), the Short-Baseline Near Detector at Fermilab, has its analysis computing here, including transfers of detector data from Fermilab. And since 2024, PSD Connect has connected any researcher in the University's Physical Sciences Division to the same cluster, with a login node and a batch queue available within about a day of signing up.
 
 Work that fits the high-throughput pattern can overflow from Pile to the Open Science Pool. Pile returns the favor, contributing its idle cycles back to the national pool.
+
+Pile is also where the Lab's computing for the Division is being brought together. Legacy infrastructure the Lab operates is being organized into Pile, so that it sits on the same Kubernetes platform, storage and services as everything else there and is looked after as one system.
+{% comment %}
+TODO (Rob, Judith): which legacy systems are moving into Pile, and on what timeline.
+This ties into the inventory and sustainability proposal.
+{% endcomment %}
+
+The longer-term role is to sustain computing support across the whole Division, not only the communities that use Pile today.
+{% comment %}
+TODO (Rob, Judith): describe the target state: capacity, services, and the support
+model for PSD-wide use. Add live Pile figures once #68 lands.
+{% endcomment %}
 
 ## Tempest, the services layer
 

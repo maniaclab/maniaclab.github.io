@@ -6,7 +6,7 @@ order: 4
 icon: database
 tagline: A United States home for ATLAS Open Data
 summary: A mirror of ATLAS Open Data in the US, with notebooks and reproducible workflows attached, so that students, educators and researchers can work with real LHC data without an experiment account.
-lead: Most of the computing the Lab operates is reachable only by members of an experiment. The Open Data Facility is the exception. It holds a United States copy of ATLAS Open Data and puts working environments directly beside it, so that the barrier to doing something real with LHC data is a browser rather than a collaboration membership.
+lead: Most of the computing the Lab operates is reachable only by members of an experiment. The Open Data Facility is the exception. It holds a United States mirror of ATLAS Open Data and puts working environments directly beside it, so that the barrier to doing something real with LHC data is a browser rather than a collaboration membership.
 facts:
   - value: 1 PB
     label: Dedicated dCache storage, separate from the production grid pools
@@ -48,6 +48,8 @@ ATLAS releases a portion of its data publicly, for education, outreach and resea
 
 The Open Data Facility closes that gap. It mirrors ATLAS Open Data in the United States, which removes a transatlantic hop for anyone working with it here, and it attaches the same kinds of working environment the Lab's other facilities provide, so the data and the compute sit next to each other.
 
+The principle is mirror, not copy. The facility serves a U.S.-side mirror of the open data CERN curates, with provenance preserved back to the original public repositories, rather than republishing it as something of its own. Anyone working with the data here can trace it to the release it came from. The mirror also exists for throughput: CERN's own open-data portal is large, several petabytes, but it is rate-limited and was not built to feed modern AI workloads. The Open Data Facility is.
+
 ## What is here
 
 Storage is a dedicated petabyte of dCache, deliberately kept separate from the production grid storage pools so that public use and experiment production cannot interfere with each other. Alongside it sits one of the Lab's large archival storage servers and a small set of worker nodes.
@@ -61,6 +63,8 @@ All of this runs on [RP1](https://rp1.hl-lhc.io), the Lab's multi-site research 
 Three audiences, with different needs. Educators and students, who need something that works in a classroom session without an account request. Outreach, where the point is that the data is genuinely the experiment's. And researchers working on AI-era methods, for whom open data is often the only corpus that can be shared, benchmarked against and published openly.
 
 That last group is why the facility is being built with the [CLARIPHY](/collaborations/clariphy/) Open Data and AI working group. Open physics data turns out to matter a great deal for machine learning research, where reproducibility and shared benchmarks depend on everyone being able to reach the same data.
+
+Access is tiered through institutional sign-on, at public, vetted and sponsored levels, so that a classroom of thirty or a researcher from outside the collaboration gets real capability without anyone creating a special account.
 
 ## Lineage
 

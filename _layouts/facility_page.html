@@ -19,6 +19,7 @@ layout: default
             </div>
             {% endfor %}
         </div>
+        {% if page.facts_note %}<p class="project-facts-note">{{ page.facts_note | escape }}</p>{% endif %}
         {% endif %}
     </div>
 </div>
